@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie Finder</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="app">
+
+  <header class="header">
+    <h1>Movie Finder</h1>
+    <p>Search movies & series instantly using OMDb API</p>
+  </header>
+
+  <div class="search-container">
+    <input
+      type="text"
+      id="movie-input"
+      placeholder="Search for a movie, series, or show..."
+    />
+    <button id="search-btn">Search</button>
+  </div>
+
+  <div id="error" class="error"></div>
+  <div id="loading" class="loading">Searching movies...</div>
+
+  <section id="results" class="results"></section>
+
+</div>
+<!-- MOVIE DETAILS MODAL -->
+<div id="modal" class="modal hidden">
+  <div class="modal-content">
+    <span id="close-modal" class="close">&times;</span>
+
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+
+
+  <script src="js/script.js"></script>
+</body>
+</html>
